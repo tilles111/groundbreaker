@@ -765,6 +765,47 @@
             ]
         },
         {
+            "pakku_id": "VcIWnm1IlvHdmp2u",
+            "pakku_links": [
+                "tZqbVLlEpHmpnBz9"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "common-capabilities"
+            },
+            "name": {
+                "curseforge": "Common Capabilities"
+            },
+            "id": {
+                "curseforge": "247007"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "CommonCapabilities-1.20.1-2.9.11.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7229/322/CommonCapabilities-1.20.1-2.9.11.jar",
+                    "id": "7229322",
+                    "parent_id": "247007",
+                    "hashes": {
+                        "sha1": "ab2cd0f0a409ea6f9b2f9bb67a57f3fe7077fd8b",
+                        "md5": "f87a3d339b635a79013ffc712dc5f802"
+                    },
+                    "required_dependencies": [
+                        "232758"
+                    ],
+                    "size": 251614,
+                    "date_published": "2025-11-16T15:51:58.893Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "k1c40AHwkGccZ1DF",
             "pakku_links": [
                 "2Ra3zMzQUkHeQEaI"
@@ -1179,6 +1220,48 @@
                     "required_dependencies": [],
                     "size": 76558,
                     "date_published": "2024-10-03T02:32:45.850Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "tZqbVLlEpHmpnBz9",
+            "pakku_links": [
+                "tZqbVLlEpHmpnBz9"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cyclops-core"
+            },
+            "name": {
+                "curseforge": "Cyclops Core"
+            },
+            "id": {
+                "curseforge": "232758"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "CyclopsCore-1.20.1-1.22.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9607/385/CyclopsCore-1.20.1-1.22.5.jar",
+                    "id": "9607385",
+                    "parent_id": "232758",
+                    "hashes": {
+                        "sha1": "cc9bc5abc9d9a65228a0462577f529ea1d6664a6",
+                        "md5": "db7024928240b82d8096232861291213"
+                    },
+                    "required_dependencies": [
+                        "232758"
+                    ],
+                    "size": 924124,
+                    "date_published": "2026-11-14T08:51:24.063Z"
                 }
             ]
         },
@@ -2637,6 +2720,46 @@
             ]
         },
         {
+            "pakku_id": "9rFCX66dTE2BPStG",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "integrated-dynamics"
+            },
+            "name": {
+                "curseforge": "Integrated Dynamics"
+            },
+            "id": {
+                "curseforge": "236307"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "IntegratedDynamics-1.20.1-1.31.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9626/465/IntegratedDynamics-1.20.1-1.31.5.jar",
+                    "id": "9626465",
+                    "parent_id": "236307",
+                    "hashes": {
+                        "sha1": "7f336ec627ee6d13ab1b943a16a07ae2bc9d3091",
+                        "md5": "5056556958a4e30930c6cd2349c8a370"
+                    },
+                    "required_dependencies": [
+                        "247007",
+                        "232758"
+                    ],
+                    "size": 4185665,
+                    "date_published": "2026-11-15T09:29:00.953Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "0zxDBrh6CjDEmCRP",
             "type": "MOD",
             "slug": {
@@ -3057,6 +3180,42 @@
                     ],
                     "size": 548776,
                     "date_published": "2026-05-27T16:07:16.080Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "BXwHJQStesTZ5hbq",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "modernfix"
+            },
+            "name": {
+                "curseforge": "ModernFix"
+            },
+            "id": {
+                "curseforge": "790626"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "modernfix-forge-5.28.8-mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9791/665/modernfix-forge-5.28.8-mc1.20.1.jar",
+                    "id": "9791665",
+                    "parent_id": "790626",
+                    "hashes": {
+                        "sha1": "cd3f8766aeb138e344a752ac6479f98980344464",
+                        "md5": "e47edc77e82b81a2a1f9157be504e5b6"
+                    },
+                    "required_dependencies": [],
+                    "size": 1045652,
+                    "date_published": "2026-11-24T14:25:19.640Z"
                 }
             ]
         },
