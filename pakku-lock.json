@@ -692,6 +692,42 @@
             ]
         },
         {
+            "pakku_id": "m5I7iOu8gziyoGrN",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "caupona"
+            },
+            "name": {
+                "curseforge": "Caupona"
+            },
+            "id": {
+                "curseforge": "656147"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "caupona-1.20.1-0.4.14.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/7112/17/caupona-1.20.1-0.4.14.jar",
+                    "id": "7112017",
+                    "parent_id": "656147",
+                    "hashes": {
+                        "sha1": "18a7d7e0e1847a52dd71648de56b3f0bf54fca2f",
+                        "md5": "3a750f5a3ecc66b91af571800f0d759b"
+                    },
+                    "required_dependencies": [],
+                    "size": 2399518,
+                    "date_published": "2025-10-16T02:42:02.237Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ksG4RGM7lclV8m8I",
             "type": "MOD",
             "slug": {
@@ -761,6 +797,43 @@
                     "required_dependencies": [],
                     "size": 724902,
                     "date_published": "2026-08-13T20:21:38.177Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "hOJKJHRi7iivoZ1c",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "clayworks"
+            },
+            "name": {
+                "curseforge": "Clayworks"
+            },
+            "id": {
+                "curseforge": "592162"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "clayworks-1.20.1-3.0.4.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6321/200/clayworks-1.20.1-3.0.4.jar",
+                    "id": "6321200",
+                    "parent_id": "592162",
+                    "hashes": {
+                        "sha1": "579db4d7f02d8102d2c12e7423c1e9ebb055434c",
+                        "md5": "8fbd0a5d62ab7f35ddac918c771d7a26"
+                    },
+                    "required_dependencies": [],
+                    "size": 1195583,
+                    "date_published": "2025-03-19T05:08:47.210Z"
                 }
             ]
         },
@@ -1908,43 +1981,6 @@
             ]
         },
         {
-            "pakku_id": "saSVTdRJWpyuPIsx",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "farmers-delight"
-            },
-            "name": {
-                "curseforge": "Farmer's Delight"
-            },
-            "id": {
-                "curseforge": "398521"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "FarmersDelight-1.20.1-1.3.4.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge",
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar",
-                    "id": "8765179",
-                    "parent_id": "398521",
-                    "hashes": {
-                        "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
-                        "md5": "a61302a31849ad9c37c6ac6e59268b75"
-                    },
-                    "required_dependencies": [],
-                    "size": 3311051,
-                    "date_published": "2026-08-29T23:16:21.707Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "Ysy1bjdc2aC6zWm6",
             "type": "MOD",
             "slug": {
@@ -2366,44 +2402,6 @@
                     "required_dependencies": [],
                     "size": 517225,
                     "date_published": "2024-07-25T18:04:52.807Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "3P5arR3QNg1NM0Ye",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "hearth-and-harvest"
-            },
-            "name": {
-                "curseforge": "Hearth and Harvest"
-            },
-            "id": {
-                "curseforge": "1212197"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "hearthandharvest-1.20.1-1.4.3.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9339/682/hearthandharvest-1.20.1-1.4.3.jar",
-                    "id": "9339682",
-                    "parent_id": "1212197",
-                    "hashes": {
-                        "sha1": "551b742810396c5eec863e1d9c1e1a24d83b4342",
-                        "md5": "b3465fef4b86c0f1bf72fa8994f2b544"
-                    },
-                    "required_dependencies": [
-                        "398521"
-                    ],
-                    "size": 3173220,
-                    "date_published": "2026-10-27T02:06:20.960Z"
                 }
             ]
         },
@@ -3146,44 +3144,6 @@
             ]
         },
         {
-            "pakku_id": "HiGUjC9r7yXs30kF",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "miners-delight-plus"
-            },
-            "name": {
-                "curseforge": "Miner's Delight +"
-            },
-            "id": {
-                "curseforge": "689630"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "miners_delight-1.20.1-1.4.5-backport.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8154/984/miners_delight-1.20.1-1.4.5-backport.jar",
-                    "id": "8154984",
-                    "parent_id": "689630",
-                    "hashes": {
-                        "sha1": "638438679800711939e7a8029ae3d5340f8c17bd",
-                        "md5": "cfc550c58340e2b8e68db48fdf951bde"
-                    },
-                    "required_dependencies": [
-                        "398521"
-                    ],
-                    "size": 548776,
-                    "date_published": "2026-05-27T16:07:16.080Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "BXwHJQStesTZ5hbq",
             "type": "MOD",
             "slug": {
@@ -3363,44 +3323,6 @@
                     "required_dependencies": [],
                     "size": 76237,
                     "date_published": "2024-05-12T16:26:46.523Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "KdGqk1w1WqUPr7Bv",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "my-nethers-delight"
-            },
-            "name": {
-                "curseforge": "My Nether's Delight"
-            },
-            "id": {
-                "curseforge": "1003673"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8636/385/MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
-                    "id": "8636385",
-                    "parent_id": "1003673",
-                    "hashes": {
-                        "sha1": "661313382f1764e14df775b0061050d946699de6",
-                        "md5": "4c425c02ff1d439442aec7e9b08a674b"
-                    },
-                    "required_dependencies": [
-                        "398521"
-                    ],
-                    "size": 903317,
-                    "date_published": "2026-08-13T00:01:37.067Z"
                 }
             ]
         },
